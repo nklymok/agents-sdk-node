@@ -1,0 +1,29 @@
+{
+  "name": "node_version",
+  "version": "1.0.0",
+  "description": "Cinema agents workflow rewritten in TypeScript",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [
+    "agents",
+    "openai",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@openai/agents": "^0.1.3",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^17.2.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
